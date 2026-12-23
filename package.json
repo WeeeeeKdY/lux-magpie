@@ -1,0 +1,31 @@
+{
+  "name": "lux-code-magpie",
+  "version": "0.1.0",
+  "description": "Lux Code as a Magpie agent: Magpie's endpoint and model catalog in ~/.lux/agent/models.json, and the model Lux sessions start on in settings.json",
+  "type": "module",
+  "files": [
+    "lux-code.agent.js",
+    "icon.svg",
+    "README.md"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-agent",
+    "lux-code",
+    "lux",
+    "llm-gateway",
+    "coding-agent"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WeeeeeKdY/lux-magpie.git"
+  },
+  "scripts": {
+    "test": "bun test/lux-code.test.mjs"
+  },
+  "magpie": {
+    "agent": "./lux-code.agent.js",
+    "icon": "https://raw.githubusercontent.com/WeeeeeKdY/lux-magpie/main/icon.svg"
+  }
+}
