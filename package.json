@@ -5,7 +5,7 @@
   "type": "module",
   "files": [
     "lux-code.agent.js",
-    "icon.svg",
+    "icon.png",
     "README.md"
   ],
   "keywords": [
@@ -26,6 +26,6 @@
   },
   "magpie": {
     "agent": "./lux-code.agent.js",
-    "icon": "https://raw.githubusercontent.com/WeeeeeKdY/lux-magpie/main/icon.svg"
+    "icon": "https://raw.githubusercontent.com/WeeeeeKdY/lux-magpie/main/icon.png"
   }
 }
