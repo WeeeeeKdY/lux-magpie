@@ -23,9 +23,8 @@
   </g>
 
   <!-- 中间极细分割线 -->
-  <line x1="636" y1="220" x2="636" y2="420" stroke="#E5E5E5" stroke-width="2"/>
+  <line x1="636" y1="258" x2="636" y2="382" stroke="#E5E5E5" stroke-width="2"/>
 
   <!-- 右侧品牌字标与定位说明 -->
-  <text x="692" y="328" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="116" font-weight="700" letter-spacing="-4" fill="#000000">lux</text>
-  <text x="696" y="384" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="500" letter-spacing="1.5" fill="#525252">CODING AGENT HARNESS</text>
+  <text x="692" y="366" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="116" font-weight="700" letter-spacing="-4" fill="#000000">lux</text>
 </svg>
