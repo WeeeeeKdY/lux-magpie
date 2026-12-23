@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <rect width="1280" height="640" fill="#FFFFFF"/>
+
+  <!-- 左侧取景角 + 平行粒子光带徽标 -->
+  <g transform="translate(220, 140) scale(0.703125)" fill="#000000">
+    <path d="M72 72 H204 V104 H104 V204 H72 Z"/>
+    <path d="M440 440 H308 V408 H408 V308 H440 Z"/>
+    <polygon points="104,104 176,104 248,176 176,248 104,176"/>
+    <circle cx="182" cy="182" r="2.8"/><circle cx="194" cy="176" r="2.7"/><circle cx="176" cy="196" r="2.8"/>
+    <circle cx="206" cy="184" r="2.6"/><circle cx="188" cy="202" r="2.7"/><circle cx="218" cy="192" r="2.5"/>
+    <circle cx="198" cy="214" r="2.6"/><circle cx="180" cy="222" r="2.7"/><circle cx="228" cy="204" r="2.4"/>
+    <circle cx="210" cy="224" r="2.5"/><circle cx="192" cy="236" r="2.6"/><circle cx="238" cy="216" r="2.4"/>
+    <circle cx="222" cy="234" r="2.4"/><circle cx="204" cy="246" r="2.5"/><circle cx="188" cy="252" r="2.4"/>
+    <circle cx="250" cy="224" r="2.1"/><circle cx="234" cy="244" r="2.2"/><circle cx="216" cy="258" r="2.2"/>
+    <circle cx="262" cy="236" r="2.0"/><circle cx="246" cy="256" r="2.1"/><circle cx="228" cy="268" r="2.1"/>
+    <circle cx="274" cy="248" r="1.9"/><circle cx="258" cy="268" r="2.0"/><circle cx="240" cy="282" r="1.9"/>
+    <circle cx="286" cy="260" r="1.8"/><circle cx="270" cy="278" r="1.9"/><circle cx="252" cy="294" r="1.8"/>
+    <circle cx="296" cy="272" r="1.7"/><circle cx="282" cy="290" r="1.7"/><circle cx="264" cy="306" r="1.7"/>
+    <circle cx="308" cy="284" r="1.5"/><circle cx="292" cy="302" r="1.6"/><circle cx="276" cy="318" r="1.5"/>
+    <circle cx="318" cy="298" r="1.4"/><circle cx="304" cy="314" r="1.4"/><circle cx="288" cy="330" r="1.4"/>
+    <circle cx="328" cy="312" r="1.2"/><circle cx="314" cy="328" r="1.2"/><circle cx="298" cy="342" r="1.2"/>
+    <circle cx="338" cy="324" r="1.0"/><circle cx="324" cy="340" r="1.0"/><circle cx="310" cy="354" r="1.0"/>
+  </g>
+
+  <!-- 中间极细分割线 -->
+  <line x1="636" y1="220" x2="636" y2="420" stroke="#E5E5E5" stroke-width="2"/>
+
+  <!-- 右侧品牌字标与定位说明 -->
+  <text x="692" y="328" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="116" font-weight="700" letter-spacing="-4" fill="#000000">lux</text>
+  <text x="696" y="384" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="500" letter-spacing="1.5" fill="#525252">CODING AGENT HARNESS</text>
+</svg>

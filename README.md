@@ -32,6 +32,12 @@ Magpie serves `/v1/chat/completions`, `/v1/responses` and `/v1/messages`. Lux (a
 speaks the first directly, so the provider is registered as an OpenAI-compatible endpoint at
 Magpie's `/v1` — the same thing `@weeeeekdy/pi-magpie` does inside Lux itself.
 
+## Brand assets
+
+- `lux-logo.svg` — the mark (viewfinder corners + stippled light beam), vector source
+- `lux-social-banner.svg` / `.png` — GitHub social preview (1280×640)
+- `icon.png` — 512×512 raster of the mark, transparent background
+
 ## License
 
 MIT

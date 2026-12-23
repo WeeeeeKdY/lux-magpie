@@ -5,6 +5,7 @@
   "type": "module",
   "files": [
     "lux-code.agent.js",
+    "lux-logo.svg",
     "icon.png",
     "README.md"
   ],
@@ -26,6 +27,6 @@
   },
   "magpie": {
     "agent": "./lux-code.agent.js",
-    "icon": "https://raw.githubusercontent.com/WeeeeeKdY/lux-magpie/main/icon.png"
+    "icon": "https://raw.githubusercontent.com/WeeeeeKdY/lux-magpie/main/lux-logo.svg"
   }
 }

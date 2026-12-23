@@ -11,7 +11,7 @@
 export const agent = {
   id: "lux-code",
   name: "Lux Code",
-  icon: "https://raw.githubusercontent.com/WeeeeeKdY/lux-magpie/main/icon.png",
+  icon: "https://raw.githubusercontent.com/WeeeeeKdY/lux-magpie/main/lux-logo.svg",
   bin: "lux",
   dir: "~/.lux/agent",
   config: "~/.lux/agent/models.json",
